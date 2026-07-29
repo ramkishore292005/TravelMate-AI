@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TravelMate AI</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>🌍 TravelMate</h2>
+
+            <p>AI Travel Planner</p>
+
+        </div>
+
+        <button class="new-chat">
+
+            <i class="fa-solid fa-plus"></i>
+
+            New Trip
+
+        </button>
+
+        <nav>
+
+            <ul>
+
+                <li class="active">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Home
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-plane"></i>
+
+                    Plan Trip
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-map-location-dot"></i>
+
+                    Destinations
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-suitcase"></i>
+
+                    Packing List
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-wallet"></i>
+
+                    Budget Planner
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-cloud-sun"></i>
+
+                    Weather
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    Saved Trips
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <div class="profile">
+
+            <i class="fa-solid fa-user-circle"></i>
+
+            <div>
+
+                <h4>Guest User</h4>
+
+                <span>Explore the World</span>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Top Bar -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h2>TravelMate AI</h2>
+
+                <p>Your Intelligent Travel Companion</p>
+
+            </div>
+
+            <button class="theme-btn">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+        </header>
+
+        <!-- Dashboard -->
+
+        <section class="dashboard">
+
+            <div class="card">
+
+                <i class="fa-solid fa-earth-asia"></i>
+
+                <h3>150+</h3>
+
+                <p>Destinations</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-route"></i>
+
+                <h3>500+</h3>
+
+                <p>Trips Planned</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-hotel"></i>
+
+                <h3>2000+</h3>
+
+                <p>Hotels</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-star"></i>
+
+                <h3>4.9</h3>
+
+                <p>User Rating</p>
+
+            </div>
+
+        </section>
+
+        <!-- Quick Suggestions -->
+
+        <section class="quick-prompts">
+
+            <button>🏖 Beach Vacation</button>
+
+            <button>🏔 Mountain Trip</button>
+
+            <button>❤️ Honeymoon</button>
+
+            <button>🎒 Backpacking</button>
+
+            <button>🏕 Adventure</button>
+
+            <button>🌍 International</button>
+
+        </section>
+
+        <!-- Chat Area -->
+
+        <section id="chat-box" class="chat-box">
+
+            <div class="bot-message">
+
+                <div class="avatar">
+
+                    🌍
+
+                </div>
+
+                <div class="message">
+
+                    <h4>TravelMate AI</h4>
+
+                    <p>
+
+                        👋 Hello!
+
+                        <br><br>
+
+                        I can help you with:
+
+                    </p>
+
+                    <ul>
+
+                        <li>✈ Plan your trips</li>
+
+                        <li>🏨 Find hotels</li>
+
+                        <li>🍽 Discover restaurants</li>
+
+                        <li>💰 Estimate budgets</li>
+
+                        <li>📅 Create itineraries</li>
+
+                        <li>🎒 Packing checklists</li>
+
+                        <li>🌤 Weather guidance</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Input -->
+
+        <footer class="input-area">
+
+            <input
+
+                type="text"
+
+                id="message"
+
+                placeholder="Ask me anything about your next trip..."
+
+            >
+
+            <button
+
+                class="send-btn"
+
+                onclick="sendMessage()">
+
+                <i class="fa-solid fa-paper-plane"></i>
+
+            </button>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+
+</html>
